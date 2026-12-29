@@ -1,0 +1,19 @@
+{
+  "name": "buscarinmuebles",
+  "displayName": "Buscar Inmuebles",
+  "version": "1.0.0",
+  "description": "Search real estate listings in Venezuela by city, neighborhood, price, bedrooms, bathrooms and more - in natural language or structured filters.",
+  "author": {
+    "name": "Buscar Inmuebles",
+    "email": "contact@buscarinmuebles.net",
+    "url": "https://buscarinmuebles.net"
+  },
+  "homepage": "https://buscarinmuebles.net/docs",
+  "repository": "https://github.com/j2machado/buscarinmuebles-plugin-for-claude",
+  "license": "MIT",
+  "keywords": ["real estate", "venezuela", "property search", "inmuebles"],
+  "documentationUrl": "https://buscarinmuebles.net/docs",
+  "supportUrl": "https://buscarinmuebles.net/docs",
+  "privacyPolicyUrl": "https://buscarinmuebles.net/privacy-policy",
+  "termsOfServiceUrl": "https://buscarinmuebles.net/terms-of-service"
+}
