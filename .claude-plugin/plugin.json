@@ -12,6 +12,7 @@
   "repository": "https://github.com/j2machado/buscarinmuebles-plugin-for-claude",
   "license": "MIT",
   "keywords": ["real estate", "venezuela", "property search", "inmuebles"],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://buscarinmuebles.net/docs",
   "supportUrl": "https://buscarinmuebles.net/docs",
   "privacyPolicyUrl": "https://buscarinmuebles.net/privacy-policy",
